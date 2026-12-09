@@ -2,7 +2,7 @@
 import streamlit as st
 import pandas as pd
 import pickle
-import matplotlib.pyplot as plt
+
 
 # =====================================
 # 1. PAGE CONFIGURATION
