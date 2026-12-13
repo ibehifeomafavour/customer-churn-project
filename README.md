@@ -1,5 +1,6 @@
 # Customer Churn Prediction
 1. Project Overview
+
 Customer Churn Prediction is a Machine Learning project designed to predict whether a customer is likely to leave a telecommunications company.
 
 Customer churn occurs when a customer stops using a company's services. Predicting churn can help businesses identify customers who may be at risk of leaving and develop strategies to improve customer retention.
