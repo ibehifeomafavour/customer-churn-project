@@ -59,7 +59,7 @@ The models were evaluated using several performance metrics:
 - F1-score
 - Confusion matrix
 The confusion matrix was used to examine correct and incorrect predictions, including customers who churned but were incorrectly predicted to stay.
-The earlier Logistic Regression result showed an accuracy of approximately 78.4%.
+The earlier Logistic Regression result showed an accuracy of approximately 73.8%.
 
 8. Tools and Technologies
 The project uses the following tools and libraries:
